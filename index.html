@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10131d">
+  <title>Orbit Browser</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%2310131d'/%3E%3Cellipse cx='20' cy='20' rx='16' ry='8' transform='rotate(-35 20 20)' fill='none' stroke='%23b8a5ff' stroke-width='2.5'/%3E%3Ccircle cx='20' cy='20' r='5' fill='%23b8a5ff'/%3E%3Ccircle cx='32' cy='10' r='3' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="browser" aria-label="Orbit browser mockup">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="6"/><ellipse cx="20" cy="20" rx="17" ry="8" transform="rotate(-35 20 20)"/><circle class="brand-dot" cx="33" cy="10" r="3"/></svg></span><span>orbit</span></div>
+      <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
+    </header>
+    <nav class="toolbar" aria-label="Browser controls">
+      <button id="back" title="Back" aria-label="Go back">&#8592;</button>
+      <button id="forward" title="Forward" aria-label="Go forward">&#8594;</button>
+      <button id="reload" title="Reload" aria-label="Reload page">&#8635;</button>
+      <form id="address-form" class="address-wrap">
+        <span class="lock" aria-hidden="true">&#128274;</span>
+        <input id="address" aria-label="Address or search" value="orbit://home" autocomplete="off" spellcheck="false">
+        <button class="go" aria-label="Go">&#8629;</button>
+      </form>
+      <button id="new-tab" title="New tab" aria-label="New tab">+</button>
+      <button id="menu" class="menu-button" title="Menu" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="tab"><span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 14.8 9.2 21.5 12l-6.7 2.8L12 21.5l-2.8-6.7L2.5 12l6.7-2.8L12 2.5Z"/></svg></span><span id="tab-title">New tab</span><button id="close-tab" aria-label="Close tab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8"/></svg></button></div>
+    <section class="page" id="page">
+      <div class="hero">
+        <div class="hero-mark">&#10022;</div>
+        <p class="eyebrow">A little space for the web</p>
+        <h1>Where to<br><span>next?</span></h1>
+        <form id="search-form" class="search-box">
+          <span>&#9906;</span><input id="search" placeholder="Search the web or enter an address" aria-label="Search the web or enter an address" autocomplete="off"><button aria-label="Search">&#8594;</button>
+        </form>
+        <div class="shortcuts">
+          <button class="shortcut" data-url="https://www.wikipedia.org"><span class="shortcut-icon wiki">W</span><span>Wikipedia</span></button>
+          <button class="shortcut" data-url="https://www.youtube.com"><span class="shortcut-icon tube">&#9654;</span><span>YouTube</span></button>
+          <button class="shortcut" data-url="https://github.com"><span class="shortcut-icon git">&#8962;</span><span>GitHub</span></button>
+          <button class="shortcut" data-url="https://www.google.com"><span class="shortcut-icon google">G</span><span>Google</span></button>
+        </div>
+      </div>
+      <footer><span>Made for exploring</span><span>&#10022; &nbsp; Orbit Browser</span></footer>
+    </section>
+  </main>
+  <script src="javascript.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
